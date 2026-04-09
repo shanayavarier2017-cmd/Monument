@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Famous Monument</title>
+</head>
+
+<body>
+    <h1>Famous Monument</h1>
+    <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Taj_Mahal"> Taj Mahal</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Eiffel_Tower"> Effile Tower</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Statue_of_Liberty"> Statue Of Liberty</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza">Pyramid</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Great_Wall_of_China"> Great Wall Of China</a></li>
+    </ul>
+    <table border="17">
+        <tr>
+            <th>Monument</th>
+            <th>Location</th>
+        </tr>
+        <tr>
+            <td>Taj Mahal</td>
+            <td>India, Agra</td>
+        </tr>
+        <tr>
+            <td>Effile Tower</td>
+            <td>France, Paris </td>
+        </tr>
+        <tr>
+            <td> Statue Of Liberty</td>
+            <td>USA, Newyork</td>
+        </tr>
+        <tr>
+            <td>Pyramid</td>
+            <td>Egypt, Cairo</td>
+        </tr>
+        <tr>
+            <td>Great Wall Of China</td>
+            <td>China, Beijing</td>
+        </tr>
+    </table>
+</body>
+
+</html>
